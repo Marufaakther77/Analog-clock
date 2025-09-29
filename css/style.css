@@ -1,0 +1,62 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #222;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: url("clock\ face.png") no-repeat center;
+  background-size: cover;
+  position: relative;
+}
+
+.hand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: left center; 
+  transform: rotate(90deg);
+}
+
+.hand.hour {
+  width: 70px;
+  height: 6px;
+  background: #000;
+  border-radius: 3px;
+  z-index: 3;
+}
+
+.hand.minute {
+  width: 100px;
+  height: 4px;
+  background: #000;
+  border-radius: 2px;
+  z-index: 4;
+}
+
+.hand.second {
+  width: 100px;  
+  height: 2px;
+  background: red;
+  border-radius: 2px;
+  z-index: 5;
+}
+
+
+.center-dot {
+  width: 12px;
+  height: 12px;
+  background: #000;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 30;
+}
